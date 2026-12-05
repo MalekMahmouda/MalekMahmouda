@@ -1,8 +1,8 @@
-## Hey 👋, I'm Malek Mahmoud!
+## Hey 👋, I'm Malek Mahmoud Eissa!
 
-**Student developer · Creator of SalahNest**
+**Student developer · Creator of [SalahNest](https://github.com/MalekMahmouda/salahnest)**
 
-I build practical apps and bilingual web experiences with English and Arabic support.
+I'm Malek Mahmoud Eissa, a student developer and the creator of SalahNest, an offline-first Islamic companion app for Windows (Electron), Android, and Web/PWA featuring prayer times, Quran, Dhikr, and Qibla tools. I also build practical apps and bilingual web experiences with English and Arabic support.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-0d9488?style=for-the-badge&logo=googlechrome&logoColor=white)](https://malekmahmouda.github.io/salahnest-homepage/)
 [![SalahNest](https://img.shields.io/badge/Try_SalahNest-0f172a?style=for-the-badge&logo=pwa&logoColor=white)](https://malekmahmouda.github.io/salahnest/)
@@ -30,12 +30,16 @@ I build practical apps and bilingual web experiences with English and Arabic sup
 
 `JavaScript` · `HTML` · `CSS` · `Electron` · `Capacitor`
 
-### My projects
+### Featured project
 
-#### 🌙 SalahNest
+#### 🌙 [SalahNest](https://github.com/MalekMahmouda/salahnest)
 An offline-first Islamic companion with prayer times, Quran, dhikr and Qibla. Built for Windows, Android and the web.
 
-[View source](https://github.com/MalekMahmouda/salahnest) · [Try the web app](https://malekmahmouda.github.io/salahnest/)
+Free and open source, with no account, no ads and no tracking.
+
+[View source](https://github.com/MalekMahmouda/salahnest) · [Download releases](https://github.com/MalekMahmouda/salahnest/releases) · [Try the web app](https://malekmahmouda.github.io/salahnest/)
+
+### More
 
 #### 🌐 My portfolio
 A bilingual home for SalahNest and my Student Portal Redesign.
